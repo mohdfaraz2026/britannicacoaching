@@ -1,0 +1,28 @@
+.hidden-btn {
+  display:none;
+}
+.sbarlist {
+  font-weight:bold!important;
+  color:#fff!important
+}
+div.ex3 {
+  background-color:lightblue;
+  height: 555px;
+  overflow: auto;
+}
+.tabh {
+	font-size: 18px;
+	color: #450f0f;
+	font-weight: bold;
+}
+.w100 {
+	width: 100%;
+}
+.float-left {
+	float: left;
+}
+.card {
+	margin-left: -.5rem!important;
+	margin-right: -.5rem!important;
+	margin-bottom: .5rem!important;
+}
