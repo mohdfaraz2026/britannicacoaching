@@ -79,7 +79,8 @@ if ($test->section == 'reading') {
                     <div class="form-group col-md-3">
                       <label class="form-label" for="files1">Upload Audio</label>
                       <input type="file" onChange="validateAdio(this.value)" class="form-control mb-2 mr-sm-2 files1" id="files1" name="files1" multiple>
-                      <span id="audSizeError" style="color:#000;font-weight:700"></span><span id="audExtError" style="color:#000;font-weight:700"></span>
+                      <span id="audSizeError" style="color:#000;font-weight:700"></span>
+                      <span id="audExtError" style="color:#000;font-weight:700"></span>
                     </div>
                     <?php //} else { 
                     ?>
